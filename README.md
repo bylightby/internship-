@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Intern Tracking Application
 
 A comprehensive intern tracking system built with Vue.js, Django, and PostgreSQL.
@@ -78,3 +79,6 @@ internship-booklet-help/
 ## Contributing
 
 This project is developed as part of an internship tracking system for educational institutions. 
+=======
+# internship-
+>>>>>>> cecce9ee780db142609e9e748db4879246cac970
